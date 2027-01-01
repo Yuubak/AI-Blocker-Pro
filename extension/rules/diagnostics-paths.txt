@@ -1,0 +1,9 @@
+# Block monitoring SDK package paths, not an entire shared CDN.
+||cdn.jsdelivr.net/npm/@bugsnag/js@
+||cdn.jsdelivr.net/npm/@bugsnag/js/
+||unpkg.com/@bugsnag/js@
+||unpkg.com/@bugsnag/js/
+||cdn.jsdelivr.net/npm/@sentry/browser@
+||cdn.jsdelivr.net/npm/@sentry/browser/
+||unpkg.com/@sentry/browser@
+||unpkg.com/@sentry/browser/

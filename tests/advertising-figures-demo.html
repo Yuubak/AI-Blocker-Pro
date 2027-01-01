@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ad figure protection test</title>
+<style>body{max-width:940px;margin:24px auto;font:16px system-ui}img{max-width:100%}figure{margin:12px 0}section{padding:10px;border-bottom:1px solid #ccc}.ad-banner{margin:0}.ordinary{color:#345}button{padding:10px}.background-creative{width:900px;height:100px;background-image:url("fixtures/ads/banner-ad.svg");background-size:cover}</style></head><body>
+<header><h1>Advertising figure regression demo</h1><nav><a id="sample" href="sample-download.txt" download>Download sample</a></nav></header>
+<main>
+<section><h2>Ordinary editorial figure — keep</h2><figure id="editorial"><img src="fixtures/ordinary.svg" width="900" height="100" alt="News photo"><figcaption>Example editorial caption</figcaption></figure></section>
+<section><h2>Ad figure — hide</h2><div class="fixture"><figure class="ad-banner" id="adfigure"><a href="https://advertiser.example/" rel="sponsored"><img src="fixtures/ads/banner-ad.svg" width="900" height="100" alt="Promotional banner"></a></figure></div></section>
+<section><h2>Mixed gallery — keep with first-party module</h2><figure id="mixed"><img src="fixtures/ordinary.svg" width="900" height="100"><img src="fixtures/ads/banner-ad.svg" width="900" height="100"><figcaption>Two illustrative images</figcaption></figure></section>
+<section><h2>Dynamic advertising figure — hide after insertion</h2><button id="add">Insert test banner</button><div id="dynamic-area"></div></section>
+<section><h2>Generic ad slot — hide</h2><div data-adv-id="17" id="generic-slot"><img src="fixtures/ads/banner-ad.svg" width="900" height="100"></div></section>
+<section><h2>CSS background banner — hide</h2><div id="css-banner" class="ad-banner background-creative"></div></section>
+</main><script>document.querySelector('#add').onclick=()=>{document.querySelector('#dynamic-area').innerHTML='<figure class="ad-banner" id="dynamic-figure"><img src="fixtures/ads/banner-ad.svg" width="900" height="100" alt="Promotional banner"></figure>';};</script></body></html>

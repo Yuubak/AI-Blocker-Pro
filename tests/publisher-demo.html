@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Publisher ad protection regression demo</title>
+<style>body{font:16px system-ui;margin:32px auto;max-width:960px}img{max-width:100%}.square{width:300px;height:250px}#background{width:900px;height:100px}button{padding:8px}</style></head><body>
+<header><h1>Regional publisher test</h1><nav id="navigation"><a href="publisher-demo.html">Home</a> · <a href="sample-download.txt" download>Download sample</a></nav></header>
+<main><h2 id="article">Normal editorial content</h2><img id="editorial" width="900" height="100" alt="News photo" src="fixtures/ordinary.svg">
+<p id="copy">This article and its image should remain. Synthetic banners below should disappear.</p>
+<div><img id="unlinked" width="900" height="100" class="ad-banner" data-src="fixtures/ads/banner-ad.svg" src="fixtures/ordinary.svg"></div>
+<div id="background" class="ad-placement" style="background-image:url('fixtures/ads/banner-ad.svg');background-size:cover"></div>
+<button id="add">Insert dynamic banner</button><div id="dynamic-area"></div>
+</main><script>document.querySelector('#add').onclick=()=>{document.querySelector('#dynamic-area').innerHTML='<img id="dynamic-banner" class="ad-banner" src="fixtures/ads/banner-ad.svg" width="900" height="100">';};</script></body></html>

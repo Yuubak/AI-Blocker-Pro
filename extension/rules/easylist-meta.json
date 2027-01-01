@@ -1,0 +1,11 @@
+{
+  "version": "202612301139",
+  "modified": "30 Dec 2026 11:39 UTC",
+  "networkRules": 3507,
+  "hostEntries": 54951,
+  "scopedSelectors": 15151,
+  "genericSelectors": 5419,
+  "popupHosts": 2477,
+  "unsupportedSkipped": 3082,
+  "source": "https://easylist.to/easylist/easylist.txt"
+}

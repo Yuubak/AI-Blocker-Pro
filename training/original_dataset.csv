@@ -1,0 +1,511 @@
+text,class_name,id_name,tag,url,width,height,label
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,733,85,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,723,95,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,728,85,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,723,85,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,733,85,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,733,95,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,733,85,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,733,90,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,723,85,1
+Advertisement,ad-container,advertisement,div,https://ads.example.com/banner,723,85,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,723,95,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,733,85,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,733,85,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,733,95,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,733,95,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,728,85,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,728,95,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,728,85,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,723,95,1
+Advertisement,ad-banner,ad-banner,div,https://ads.example.com/banner,728,90,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,728,85,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,723,90,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,723,85,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,728,85,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,728,90,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,733,90,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,723,95,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,728,95,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,723,90,1
+Sponsored,sponsored,sponsored,div,https://ads.example.com/sponsored,723,95,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,728,95,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,733,90,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,733,85,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,733,85,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,723,95,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,723,90,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,723,85,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,723,90,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,728,90,1
+Sponsored Advertisement,sponsored-content,sponsored-ad,div,https://ads.example.com/sponsored,733,90,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,723,90,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,728,85,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,733,90,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,733,95,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,733,85,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,733,95,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,723,95,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,733,85,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,723,90,1
+Advertisement,advertisement,ad1,div,https://doubleclick.net/ad,728,90,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,733,95,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,733,85,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,733,90,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,723,85,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,723,90,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,728,90,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,723,85,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,733,95,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,728,85,1
+,adsbygoogle,google_ads,iframe,https://googleads.g.doubleclick.net/pagead,733,90,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,728,95,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,728,85,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,728,85,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,723,95,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,733,95,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,728,95,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,733,90,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,733,90,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,728,85,1
+,ad-container,google_ads_iframe,iframe,https://googlesyndication.com/pagead,723,95,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,300,245,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,295,245,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,295,255,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,295,255,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,300,255,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,295,250,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,300,255,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,300,255,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,300,255,1
+Advertisement,ad-container,ad-box,div,https://ads.example.com,295,255,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,305,245,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,305,255,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,300,255,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,300,245,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,300,250,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,295,250,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,295,255,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,305,250,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,305,245,1
+Sponsored product,sponsored,sponsor1,div,https://ads.example.com/product,305,245,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,305,250,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,305,255,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,305,245,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,295,250,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,295,255,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,305,245,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,305,250,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,300,245,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,295,250,1
+Buy now and save 50 percent,ad-banner,offer1,div,https://ads.example.com/product,300,245,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,295,245,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,305,245,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,295,255,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,300,245,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,305,245,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,295,255,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,300,255,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,295,250,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,305,255,1
+Limited time offer,advertisement,sale1,div,https://advert.example.com,300,245,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,305,255,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,305,245,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,305,250,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,300,255,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,305,250,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,300,255,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,300,245,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,295,245,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,295,250,1
+Special promotion,promo-ad,promo1,div,https://ads.example.com/promo,295,255,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,305,245,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,305,245,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,295,245,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,305,255,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,295,245,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,295,245,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,300,245,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,305,245,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,300,255,1
+,ad-container,ad-slot,iframe,https://doubleclick.net,300,245,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,341,275,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,341,285,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,341,280,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,331,280,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,336,275,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,331,275,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,341,280,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,336,280,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,336,280,1
+Advertisement,advertisement,ad336,div,https://ads.example.com,341,275,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,341,285,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,341,275,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,331,280,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,341,280,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,331,275,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,331,275,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,341,280,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,331,280,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,331,280,1
+Sponsored content,sponsored-content,sponsored336,div,https://ads.example.com,336,275,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,331,280,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,341,275,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,331,285,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,341,275,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,331,275,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,331,280,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,336,280,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,331,280,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,331,275,1
+Buy now,ad-wrapper,offer336,div,https://adserver.example.com,336,275,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,300,600,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,300,600,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,300,605,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,305,605,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,305,605,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,300,595,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,295,600,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,295,595,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,305,605,1
+Advertisement,ad-container,sidebar-ad,div,https://ads.example.com,305,595,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,305,600,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,295,595,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,305,600,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,305,605,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,295,595,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,305,595,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,295,595,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,305,595,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,305,595,1
+Sponsored Advertisement,sponsored,side-sponsored,div,https://doubleclick.net,300,595,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,305,595,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,305,605,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,295,605,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,295,600,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,305,605,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,305,605,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,300,600,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,295,605,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,305,600,1
+,adsbygoogle,google-side-ad,iframe,https://googlesyndication.com,295,600,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,160,595,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,165,605,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,160,600,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,160,595,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,155,600,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,165,605,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,155,595,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,165,595,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,165,600,1
+Advertisement,ad-banner,vertical-ad,div,https://ads.example.com,155,600,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,155,595,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,160,600,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,155,600,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,165,605,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,160,605,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,165,605,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,155,605,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,165,600,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,165,595,1
+Sponsored,sponsored,vertical-sponsored,div,https://advert.example.com,155,600,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,965,245,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,975,255,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,965,250,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,970,255,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,965,255,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,970,245,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,975,255,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,970,255,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,970,250,1
+Advertisement,leaderboard,top-ad,div,https://ads.example.com,965,245,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,975,250,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,970,245,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,965,250,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,965,255,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,970,245,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,975,250,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,975,255,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,970,255,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,965,245,1
+Sponsored content,billboard,billboard-ad,div,https://doubleclick.net,965,255,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,105,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,100,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,325,105,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,100,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,95,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,320,100,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,100,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,105,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,105,1
+Buy now and get 50 percent discount,promotion,promo1,section,https://shopping.example.com/ad,315,100,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,325,100,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,325,105,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,315,95,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,315,95,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,320,95,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,315,105,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,320,100,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,325,105,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,315,100,1
+Limited time offer shop now,promo-ad,promo2,div,https://shopping.example.com,315,105,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,315,100,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,315,100,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,315,95,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,320,100,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,320,95,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,315,95,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,325,95,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,320,100,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,320,95,1
+Free shipping buy now,ad-wrapper,shipping-ad,div,https://ads.example.com,320,100,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,733,95,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,728,95,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,733,90,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,723,85,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,728,85,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,733,90,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,723,85,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,733,90,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,728,95,1
+Special promotion available,promotion,promotion1,section,https://shopping.example.com,728,90,1
+,container,box1,div,https://adserver.example.com/display,733,95,1
+,container,box1,div,https://adserver.example.com/display,723,90,1
+,container,box1,div,https://adserver.example.com/display,733,85,1
+,container,box1,div,https://adserver.example.com/display,728,85,1
+,container,box1,div,https://adserver.example.com/display,733,90,1
+,container,box1,div,https://adserver.example.com/display,723,95,1
+,container,box1,div,https://adserver.example.com/display,733,95,1
+,container,box1,div,https://adserver.example.com/display,733,95,1
+,container,box1,div,https://adserver.example.com/display,733,95,1
+,container,box1,div,https://adserver.example.com/display,723,90,1
+,content-box,box2,div,https://doubleclick.net/display,300,245,1
+,content-box,box2,div,https://doubleclick.net/display,305,250,1
+,content-box,box2,div,https://doubleclick.net/display,305,250,1
+,content-box,box2,div,https://doubleclick.net/display,305,245,1
+,content-box,box2,div,https://doubleclick.net/display,305,250,1
+,content-box,box2,div,https://doubleclick.net/display,305,250,1
+,content-box,box2,div,https://doubleclick.net/display,305,250,1
+,content-box,box2,div,https://doubleclick.net/display,300,250,1
+,content-box,box2,div,https://doubleclick.net/display,305,250,1
+,content-box,box2,div,https://doubleclick.net/display,305,245,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,331,280,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,341,280,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,341,285,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,331,285,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,341,280,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,336,285,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,331,280,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,336,275,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,336,285,1
+,widget,widget-ad,div,https://googlesyndication.com/pagead,341,285,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,300,250,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,300,250,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,305,245,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,305,250,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,305,245,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,305,245,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,300,255,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,305,255,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,305,250,1
+,slot,ad-slot,iframe,https://googleadservices.com/pagead,295,245,1
+Breaking news about technology,article,news1,article,https://news.example.com,713,489,0
+Breaking news about technology,article,news1,article,https://news.example.com,684,521,0
+Breaking news about technology,article,news1,article,https://news.example.com,682,479,0
+Breaking news about technology,article,news1,article,https://news.example.com,671,472,0
+Breaking news about technology,article,news1,article,https://news.example.com,685,500,0
+Breaking news about technology,article,news1,article,https://news.example.com,709,524,0
+Breaking news about technology,article,news1,article,https://news.example.com,719,474,0
+Breaking news about technology,article,news1,article,https://news.example.com,699,496,0
+Breaking news about technology,article,news1,article,https://news.example.com,726,510,0
+Breaking news about technology,article,news1,article,https://news.example.com,706,482,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,715,514,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,694,501,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,695,485,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,679,511,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,714,470,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,727,518,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,725,519,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,726,476,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,719,497,0
+Scientists discovered a new planet,article-content,content1,article,https://science.example.com,684,481,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,721,414,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,703,399,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,673,405,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,685,428,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,724,377,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,699,378,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,721,399,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,712,403,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,705,408,0
+Python is a programming language,content,python1,div,https://tutorial.example.com,690,430,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,618,427,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,598,409,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,622,416,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,627,402,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,597,423,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,628,405,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,598,427,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,580,417,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,625,400,0
+Today's weather forecast,weather,weather1,section,https://weather.example.com,598,386,0
+How to learn machine learning,article,ml1,article,https://education.example.com,718,485,0
+How to learn machine learning,article,ml1,article,https://education.example.com,723,510,0
+How to learn machine learning,article,ml1,article,https://education.example.com,687,519,0
+How to learn machine learning,article,ml1,article,https://education.example.com,719,503,0
+How to learn machine learning,article,ml1,article,https://education.example.com,701,510,0
+How to learn machine learning,article,ml1,article,https://education.example.com,685,487,0
+How to learn machine learning,article,ml1,article,https://education.example.com,698,474,0
+How to learn machine learning,article,ml1,article,https://education.example.com,715,488,0
+How to learn machine learning,article,ml1,article,https://education.example.com,685,487,0
+How to learn machine learning,article,ml1,article,https://education.example.com,691,490,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,727,504,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,675,478,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,679,484,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,694,514,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,679,515,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,683,474,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,696,496,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,691,504,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,699,496,0
+New technology trends in 2026,news,tech1,article,https://news.example.com,673,483,0
+Football match results today,sports,sport1,article,https://sports.example.com,723,496,0
+Football match results today,sports,sport1,article,https://sports.example.com,694,527,0
+Football match results today,sports,sport1,article,https://sports.example.com,719,507,0
+Football match results today,sports,sport1,article,https://sports.example.com,730,514,0
+Football match results today,sports,sport1,article,https://sports.example.com,671,524,0
+Football match results today,sports,sport1,article,https://sports.example.com,726,518,0
+Football match results today,sports,sport1,article,https://sports.example.com,706,494,0
+Football match results today,sports,sport1,article,https://sports.example.com,700,470,0
+Football match results today,sports,sport1,article,https://sports.example.com,730,492,0
+Football match results today,sports,sport1,article,https://sports.example.com,689,518,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,694,424,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,727,423,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,696,404,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,717,417,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,704,421,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,708,427,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,684,401,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,684,387,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,697,401,0
+Introduction to artificial intelligence,content,ai1,div,https://education.example.com,671,394,0
+How computers work,article-content,computer1,article,https://education.example.com,691,512,0
+How computers work,article-content,computer1,article,https://education.example.com,713,521,0
+How computers work,article-content,computer1,article,https://education.example.com,695,516,0
+How computers work,article-content,computer1,article,https://education.example.com,680,523,0
+How computers work,article-content,computer1,article,https://education.example.com,699,528,0
+How computers work,article-content,computer1,article,https://education.example.com,678,509,0
+How computers work,article-content,computer1,article,https://education.example.com,704,471,0
+How computers work,article-content,computer1,article,https://education.example.com,728,495,0
+How computers work,article-content,computer1,article,https://education.example.com,707,506,0
+How computers work,article-content,computer1,article,https://education.example.com,712,471,0
+History of computer science,article,history1,article,https://history.example.com,675,511,0
+History of computer science,article,history1,article,https://history.example.com,697,478,0
+History of computer science,article,history1,article,https://history.example.com,725,499,0
+History of computer science,article,history1,article,https://history.example.com,681,473,0
+History of computer science,article,history1,article,https://history.example.com,686,494,0
+History of computer science,article,history1,article,https://history.example.com,690,483,0
+History of computer science,article,history1,article,https://history.example.com,699,490,0
+History of computer science,article,history1,article,https://history.example.com,691,518,0
+History of computer science,article,history1,article,https://history.example.com,726,494,0
+History of computer science,article,history1,article,https://history.example.com,687,518,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,830,623,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,796,586,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,823,575,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,800,571,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,817,604,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,773,630,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,792,584,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,811,574,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,819,611,0
+Programming tutorial,tutorial,tutorial1,article,https://learn.example.com,772,618,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,771,530,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,785,482,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,823,471,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,809,479,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,785,478,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,800,512,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,777,506,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,830,483,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,799,514,0
+Latest sports news,news-content,sports2,article,https://sports.example.com,786,519,0
+University information,main-content,university,main,https://university.example.com,993,680,0
+University information,main-content,university,main,https://university.example.com,1008,708,0
+University information,main-content,university,main,https://university.example.com,1017,715,0
+University information,main-content,university,main,https://university.example.com,977,719,0
+University information,main-content,university,main,https://university.example.com,1022,680,0
+University information,main-content,university,main,https://university.example.com,989,676,0
+University information,main-content,university,main,https://university.example.com,1007,671,0
+University information,main-content,university,main,https://university.example.com,1029,689,0
+University information,main-content,university,main,https://university.example.com,1006,713,0
+University information,main-content,university,main,https://university.example.com,1028,694,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,995,90,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,1015,42,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,974,67,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,1014,83,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,1010,45,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,976,74,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,1019,49,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,1024,73,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,1008,81,0
+Navigation menu,navigation,nav1,nav,https://news.example.com,977,80,0
+Website footer,footer,footer1,footer,https://news.example.com,1006,220,0
+Website footer,footer,footer1,footer,https://news.example.com,972,192,0
+Website footer,footer,footer1,footer,https://news.example.com,1004,197,0
+Website footer,footer,footer1,footer,https://news.example.com,1012,193,0
+Website footer,footer,footer1,footer,https://news.example.com,974,202,0
+Website footer,footer,footer1,footer,https://news.example.com,1011,191,0
+Website footer,footer,footer1,footer,https://news.example.com,970,224,0
+Website footer,footer,footer1,footer,https://news.example.com,996,222,0
+Website footer,footer,footer1,footer,https://news.example.com,1001,176,0
+Website footer,footer,footer1,footer,https://news.example.com,997,193,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,310,427,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,323,399,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,315,379,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,297,381,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,316,403,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,311,387,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,309,421,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,328,404,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,319,400,0
+Sidebar information,sidebar,side1,aside,https://news.example.com,299,397,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,722,416,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,707,387,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,690,424,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,685,423,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,729,375,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,687,426,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,698,385,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,718,399,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,706,409,0
+Article image,article-image,image1,img,https://news.example.com/image.jpg,712,394,0
+Product information,product-description,product1,div,https://shop.example.com/product,591,471,0
+Product information,product-description,product1,div,https://shop.example.com/product,601,524,0
+Product information,product-description,product1,div,https://shop.example.com/product,590,481,0
+Product information,product-description,product1,div,https://shop.example.com/product,601,483,0
+Product information,product-description,product1,div,https://shop.example.com/product,592,521,0
+Product information,product-description,product1,div,https://shop.example.com/product,586,491,0
+Product information,product-description,product1,div,https://shop.example.com/product,587,526,0
+Product information,product-description,product1,div,https://shop.example.com/product,608,514,0
+Product information,product-description,product1,div,https://shop.example.com/product,626,487,0
+Product information,product-description,product1,div,https://shop.example.com/product,605,470,0
+Search results,search-results,results,section,https://search.example.com,903,630,0
+Search results,search-results,results,section,https://search.example.com,882,575,0
+Search results,search-results,results,section,https://search.example.com,885,616,0
+Search results,search-results,results,section,https://search.example.com,896,601,0
+Search results,search-results,results,section,https://search.example.com,905,618,0
+Search results,search-results,results,section,https://search.example.com,885,614,0
+Search results,search-results,results,section,https://search.example.com,900,611,0
+Search results,search-results,results,section,https://search.example.com,915,601,0
+Search results,search-results,results,section,https://search.example.com,898,620,0
+Search results,search-results,results,section,https://search.example.com,871,575,0
+Comments section,comments,comments1,section,https://news.example.com,688,484,0
+Comments section,comments,comments1,section,https://news.example.com,695,514,0
+Comments section,comments,comments1,section,https://news.example.com,685,489,0
+Comments section,comments,comments1,section,https://news.example.com,712,507,0
+Comments section,comments,comments1,section,https://news.example.com,693,500,0
+Comments section,comments,comments1,section,https://news.example.com,705,503,0
+Comments section,comments,comments1,section,https://news.example.com,692,497,0
+Comments section,comments,comments1,section,https://news.example.com,717,505,0
+Comments section,comments,comments1,section,https://news.example.com,691,492,0
+Comments section,comments,comments1,section,https://news.example.com,714,499,0

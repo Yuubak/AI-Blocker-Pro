@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Blocker Pro</title><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="popup.css"></head>
+<body><header class="row"><div class="brand"><img src="icons/48.png" alt=""><div>AI Blocker <span class="pro">PRO</span><small>LOCAL PROTECTION</small></div></div><button class="icon-btn" id="dashboard" title="Open dashboard" aria-label="Open dashboard">↗</button></header>
+<main class="stack">
+<div class="hero"><div class="row"><span class="pill" id="status"><span class="dot"></span><span id="statusText">Loading…</span></span><label class="toggle-wrap"><span class="sr">Global protection</span><input type="checkbox" class="switch" id="enabled"></label></div>
+<div class="hero-title" id="heroTitle">Stay focused.</div><p id="heroDesc">Your protection settings are loading.</p>
+<div class="site"><div class="site-icon">◎</div><div class="site-copy"><span class="small">CURRENT WEBSITE</span><strong id="site">—</strong></div><input type="checkbox" class="switch" id="siteEnabled" aria-label="Protect this website"></div>
+</div>
+<div class="metrics"><div class="tile"><div class="label">This page</div><div class="metric" id="pageHidden">—</div><div class="small">Elements hidden</div></div><div class="tile"><div class="label">All time</div><div class="metric" id="totalHidden">—</div><div class="small">Elements hidden</div></div></div>
+<div class="group"><div class="row"><div><strong>Network filtering</strong><div class="small">Block known ad requests using expanded filters</div></div><input id="network" class="switch" type="checkbox" aria-label="Network filtering"></div><div class="separator"></div>
+<div class="row"><div><strong>Intelligent page cleanup</strong><div class="small">Local ML + element rules</div></div><input id="cosmetic" class="switch" type="checkbox" aria-label="Intelligent page cleanup"></div></div>
+<div class="row actions"><button id="pick" class="button ghost">⊕ Pick element</button><button id="rescan" class="button ghost">↻ Rescan</button></div>
+<div class="row"><span>Pop-up protection</span><input type="checkbox" class="switch" id="popups" aria-label="Pop-up protection"></div>
+<div class="row"><span>Block gambling ad tabs</span><input type="checkbox" class="switch" id="betting" aria-label="Block gambling ad tabs"></div>
+<div class="row"><div><strong>Preserve legitimate new-tab links</strong><div class="small">Target recognized ads only</div></div><input type="checkbox" class="switch" id="preserveLinks" aria-label="Preserve legitimate new-tab links"></div>
+<div class="row"><div><strong>Block new tabs on this site</strong><div class="small">Requires preserve-links OFF · may block normal links</div></div><input type="checkbox" class="switch" id="strictSite" aria-label="Block all site-opened new tabs"></div>
+<div class="row"><div><strong>Privacy filtering on this site</strong><div class="small">Turn off for compatibility</div></div><input id="sitePrivacy" class="switch" type="checkbox" aria-label="Privacy filtering on this site"></div>
+<div class="row"><span>Video ad assistance</span><input type="checkbox" class="switch" id="video" aria-label="Video ad assistance"></div><div id="notice" class="notice" role="status" aria-live="polite"></div>
+<button class="button primary" id="openDashboard">Open control center <span aria-hidden="true">↗</span></button>
+</main><footer class="row"><span class="key">Private by design · No API needed</span><span class="key" id="mode">Balanced</span></footer><script src="common.js"></script><script src="popup.js"></script></body></html>

@@ -1,0 +1,3 @@
+# Limit shared-host blocking to analytics-specific URLs. GTM containers and Facebook login SDK remain untouched.
+||www.googletagmanager.com/gtag/js^
+||www.googletagmanager.com/gtag/destination^
