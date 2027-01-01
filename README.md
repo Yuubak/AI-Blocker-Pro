@@ -58,6 +58,17 @@ Filtering is performed locally. Settings and aggregate statistics are stored in 
 
 Some unmarked advertisements, server-inserted video ads and changing website layouts may evade filtering. If a site breaks, pause protection, use the site allowlist or disable the affected layer and reload.
 
-## License and third-party data
+## License and Third-Party Data
 
-**Publication review:** The license for original project material must be confirmed by the rights holder before public release. EasyList source and derived data retain their separately documented CC BY-SA 3.0 license and attribution. See [third-party filter attribution](THIRD_PARTY_FILTERS.md).
+The original AI Blocker Pro source code is released
+under the MIT License.
+
+Copyright (c) 2027 Yubak Rawat.
+
+See the [LICENSE](LICENSE) file for details.
+
+The bundled EasyList source and derived filter data
+retain their separate CC BY-SA 3.0 license.
+
+See [THIRD_PARTY_FILTERS.md](THIRD_PARTY_FILTERS.md)
+for attribution and licensing details.
