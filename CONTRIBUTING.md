@@ -12,4 +12,6 @@ For proposed changes:
 
 Do not add credentials, user browsing logs or private website content to commits. Do not submit automated or duplicate contributions solely to inflate contribution activity.
 
-The license for original project material must be confirmed before accepting contributions.
+Contributions to the original project source code are
+accepted under the MIT License. Third-party materials
+must retain their applicable licenses and attribution.
